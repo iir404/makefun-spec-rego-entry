@@ -1,0 +1,1 @@
+# makefun-spec-rego-entry
